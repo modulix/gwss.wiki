@@ -14,6 +14,10 @@ If you create some useful service with for this server, I will be happy to add i
 ## Demo
 Have a look on : http://gwss.modulix.net
 ## Documentation
+* [Documentation](https://github.com/modulix/gwss/wiki/Doc)
+* [FAQ](https://github.com/modulix/gwss/wiki/FAQ)
+* [Bugs](https://github.com/modulix/gwss/issues)
+
 ## Links
 <ul>
 <li></li>
