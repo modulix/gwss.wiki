@@ -9,6 +9,7 @@ $ cp gwss/etc/init.d/gwss-redhat /etc/init.d/gwss
 ```
 
 After copy, you can update the path of gwss in this file :
+
     DAEMON=/var/www/bin/gwss.py
 or
     gwss=${GWSS-/var/www/bin/gwss.py}
