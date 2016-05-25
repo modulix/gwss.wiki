@@ -39,6 +39,7 @@ $ pip install CouchDB
 $ git clone https://github.com/modulix/gwss.git
 ```
 ### Copy files
+You need to choose a bin directory for gwss daemon, here we use /var/www/bin. Applications using this service are, by default in "services" subdirectory but you can change that in config file...
 ```bash
 $ cp -r gwss/bin /var/www/bin
 ```
@@ -46,7 +47,7 @@ Edit /var/www/bin/config.py to update path if needed.
 
 If you want to play with included html pages, you need also to copy content in the nginx server root directory. 
 ```bash
-$ cp -r gwss/public_html /var/www/html
+$ cp -r gwss/public_html /usr/share/nginx/html
 ```
 Update your system services manager to be able to launch gwss as service :
 #### systemd
