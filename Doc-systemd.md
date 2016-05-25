@@ -2,9 +2,9 @@
 
 Copy from sources the service definition file to systemd :
 
-'''bash
+```bash
 $ cp gwss/etc/systemd/gwss.service /usr/lib/systemd/system/
-'''
+```
 
 After copy, you can update the path of gwss in this file :
 
